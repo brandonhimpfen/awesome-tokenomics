@@ -24,7 +24,6 @@
 Core frameworks and resources for understanding tokenomics design.
 
 - [Token Engineering Commons](https://tokenengineering.net/) — Community and resources for token engineering research and design.
-- [CadCAD](https://github.com/cadCAD-org/cadCAD) — Simulation framework for complex systems and token economies.
 - [BlockScience](https://block.science/) — Research and tools for modeling cryptoeconomic systems.
 - [Radicle Token Engineering](https://www.radicle.xyz/) — Open source ecosystem exploring decentralized governance and token design.
 - [Outlier Ventures Resources](https://outlierventures.io/) — Research and frameworks for token economy design.
@@ -44,7 +43,7 @@ Common token structures and economic patterns used in blockchain systems.
 
 Tools for modeling token economies and testing incentive structures.
 
-- [CadCAD](https://github.com/cadCAD-org/cadCAD) — Agent-based simulation for token systems.
+- [CadCAD](https://github.com/cadCAD-org/cadCAD) — Agent-based simulation framework for modeling complex token systems and incentive dynamics.
 - [TokenSPICE](https://github.com/tokenspice/tokenspice) — Simulator for token economic systems.
 - [Gauntlet](https://gauntlet.network/) — Risk modeling and simulation for DeFi protocols.
 - [Machinations](https://machinations.io/) — Visual simulation platform for economic systems and game economies.

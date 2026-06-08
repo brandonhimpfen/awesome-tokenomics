@@ -61,6 +61,7 @@ Platforms and tools for analyzing token performance and economic health.
 - [Glassnode](https://glassnode.com/) — On-chain data and insights into token flows.
 - [Nansen](https://www.nansen.ai/) — Wallet tracking and on-chain analytics.
 - [Dune](https://dune.com/) — Custom dashboards and query-based blockchain analytics.
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) — On-chain trust scoring for autonomous AI agents on Solana. Verify agent wallet identity and behavioral reputation before token distributions, reward emissions, or autonomous economy interactions. MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Token Distribution & Emissions
 
